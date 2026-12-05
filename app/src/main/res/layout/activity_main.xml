@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="#000000">
+
+    <com.pedro.library.view.OpenGlView
+        android:id="@+id/glView"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1" />
+
+    <ScrollView
+        android:layout_width="260dp"
+        android:layout_height="match_parent"
+        android:background="#222222">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="तैयार"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:paddingBottom="6dp" />
+
+            <EditText
+                android:id="@+id/etServer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="सर्वर URL"
+                android:text="rtmps://live-api-s.facebook.com:443/rtmp/"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#888888"
+                android:textSize="12sp"
+                android:inputType="textUri" />
+
+            <EditText
+                android:id="@+id/etKey"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="स्ट्रीम की (Stream Key)"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#888888"
+                android:textSize="12sp"
+                android:inputType="textPassword" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/swNoise"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="नॉइज़ रिडक्शन"
+                android:textColor="#FFFFFF"
+                android:checked="true"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp" />
+
+            <Button
+                android:id="@+id/btnLive"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="लाइव शुरू करें" />
+
+            <Button
+                android:id="@+id/btnSwitch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="कैमरा बदलें (फ्रंट/बैक)" />
+
+            <Button
+                android:id="@+id/btnMute"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="म्यूट करें" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
